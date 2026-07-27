@@ -1,0 +1,22 @@
+[package]
+name = "prediction_market"
+version = "0.1.0"
+description = "Solana Prediction Market Protocol"
+edition = "2021"
+
+[lib]
+name = "prediction_market"
+crate-type = ["cdylib", "lib"]
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "=0.30.0"
+anchor-spl = "=0.30.0"
+
+[dev-dependencies]

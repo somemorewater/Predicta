@@ -1,0 +1,26 @@
+[toolchain]
+anchor_version = "0.30.0"
+solana_version = "2.1.0"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.localnet]
+prediction_market = "F6RH4L6q6HyfJGbMfCVpckJ6T5CE1KqLxMBRj8gGKXPB"
+
+[programs.devnet]
+prediction_market = "F6RH4L6q6HyfJGbMfCVpckJ6T5CE1KqLxMBRj8gGKXPB"
+
+[programs.mainnet-beta]
+prediction_market = "F6RH4L6q6HyfJGbMfCVpckJ6T5CE1KqLxMBRj8gGKXPB"
+
+[[test.genesis]]
+address = "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+program = "spl-token-2022"
+
+[[test.validator]]
+url = "https://api.devnet.solana.com"
+
+[test]
+startup_wait = 10000
