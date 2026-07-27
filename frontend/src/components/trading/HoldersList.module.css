@@ -1,0 +1,19 @@
+.wrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.header { padding: var(--space-5) var(--space-5) 0; font-weight: 700; font-size: 1rem; }
+.list { display: flex; flex-direction: column; }
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+}
+.rank { color: var(--text-tertiary); width: 20px; font-weight: 700; }
+.addr { flex: 1; font-family: var(--font-mono); }
+.shares { display: flex; gap: var(--space-3); font-weight: 600; }

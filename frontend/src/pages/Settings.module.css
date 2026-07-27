@@ -1,0 +1,63 @@
+.header { padding: var(--space-8) 0 var(--space-6); }
+.title { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; }
+.layout { display: grid; grid-template-columns: 220px 1fr; gap: var(--space-8); padding-bottom: var(--space-12); }
+@media (max-width: 800px) { .layout { grid-template-columns: 1fr; } }
+.nav { display: flex; flex-direction: column; gap: 2px; position: sticky; top: 84px; height: fit-content; }
+.navItem {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+.navItem:hover { background: var(--bg-elevated); color: var(--text-primary); }
+.navItemActive { background: var(--accent-soft); color: var(--accent); }
+
+.section { display: flex; flex-direction: column; gap: var(--space-5); }
+.card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: var(--space-6); }
+.cardTitle { font-weight: 700; font-size: 1.05rem; margin-bottom: var(--space-1); }
+.cardDesc { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: var(--space-5); }
+.row { display: flex; align-items: center; justify-content: space-between; padding: var(--space-4) 0; border-top: 1px solid var(--border-color); }
+.row:first-of-type { border-top: none; padding-top: 0; }
+.rowLabel { font-weight: 600; font-size: 0.9rem; }
+.rowDesc { font-size: 0.8rem; color: var(--text-tertiary); margin-top: 2px; }
+
+.themeOptions { display: flex; gap: var(--space-3); }
+.themeCard {
+  flex: 1;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  cursor: pointer;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.88rem;
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-2);
+}
+.themeCardActive { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+
+.toggle {
+  width: 42px; height: 24px;
+  border-radius: 999px;
+  background: var(--border-color);
+  border: none;
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background var(--transition-fast);
+}
+.toggleOn { background: var(--accent); }
+.toggleKnob {
+  position: absolute;
+  top: 3px; left: 3px;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform var(--transition-fast);
+}
+.toggleKnobOn { transform: translateX(18px); }

@@ -1,0 +1,12 @@
+.wrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+.title { font-weight: 700; font-size: 1rem; margin-bottom: var(--space-4); }
+.legend { display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3); }
+.legendRow { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; }
+.swatch { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+.legendLabel { flex: 1; color: var(--text-secondary); }
+.legendValue { font-weight: 700; }

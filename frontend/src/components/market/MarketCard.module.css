@@ -1,0 +1,95 @@
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-fast);
+  height: 100%;
+}
+.card:hover {
+  border-color: var(--border-color-hover);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+.imageWrap {
+  position: relative;
+  height: 140px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.badges {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  gap: 6px;
+}
+.timeChip {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(10, 10, 16, 0.65);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  backdrop-filter: blur(4px);
+}
+.body {
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  flex: 1;
+}
+.title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.6em;
+}
+.metaRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  color: var(--text-tertiary);
+}
+.priceRow {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: auto;
+}
+.priceBtn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 9px 6px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.yesBtn { background: var(--yes-soft); color: var(--yes-color); }
+.yesBtn:hover { background: var(--yes-color); color: #072316; }
+.noBtn { background: var(--no-soft); color: var(--no-color); }
+.noBtn:hover { background: var(--no-color); color: #2a0509; }
+.priceLabel { font-size: 0.68rem; text-transform: uppercase; opacity: 0.85; }
+.priceValue { font-size: 0.92rem; }

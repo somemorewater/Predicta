@@ -1,0 +1,44 @@
+.banner {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+}
+.bannerImg { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.55); }
+.bannerOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(180deg, transparent 0%, var(--bg-base) 95%);
+}
+.bannerContent { padding: var(--space-6) 0; width: 100%; }
+.badgeRow { display: flex; gap: var(--space-2); margin-bottom: var(--space-3); }
+.marketTitle { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 800; color: #fff; letter-spacing: -0.02em; max-width: 800px; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: var(--space-8);
+  padding: var(--space-8) 0 var(--space-12);
+}
+@media (max-width: 980px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.main { display: flex; flex-direction: column; gap: var(--space-6); }
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+.cardTitle { font-weight: 700; font-size: 1rem; margin-bottom: var(--space-3); }
+.description { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.7; }
+.metaGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); margin-top: var(--space-4); }
+@media (max-width: 600px) { .metaGrid { grid-template-columns: repeat(2, 1fr); } }
+.metaItem { display: flex; flex-direction: column; gap: 4px; }
+.metaLabel { font-size: 0.74rem; color: var(--text-tertiary); }
+.metaValue { font-weight: 700; font-size: 1rem; }
+.chartGrid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); }
+@media (max-width: 700px) { .chartGrid { grid-template-columns: 1fr; } }
+.rulesText { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.7; }
+.sourceLink { color: var(--accent); font-size: 0.88rem; word-break: break-all; }

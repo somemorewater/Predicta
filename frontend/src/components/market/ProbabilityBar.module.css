@@ -1,0 +1,19 @@
+.wrap { display: flex; flex-direction: column; gap: var(--space-2); }
+.labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.bar {
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--no-soft);
+  overflow: hidden;
+  display: flex;
+}
+.fill {
+  height: 100%;
+  background: var(--yes-color);
+  transition: width 0.4s ease;
+}

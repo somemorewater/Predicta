@@ -1,0 +1,49 @@
+.header { padding: var(--space-8) 0 var(--space-6); }
+.title { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: var(--space-2); }
+.desc { color: var(--text-secondary); }
+.podium { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--space-4); margin-bottom: var(--space-8); }
+@media (max-width: 700px) { .podium { grid-template-columns: 1fr; } }
+.podiumCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-2);
+  position: relative;
+}
+.podiumCard.first { border-color: #ffd54a; order: 2; transform: translateY(-12px); }
+.podiumCard.second { order: 1; }
+.podiumCard.third { order: 3; }
+@media (max-width: 700px) {
+  .podiumCard.first, .podiumCard.second, .podiumCard.third { order: initial; transform: none; }
+}
+.rankBadge {
+  position: absolute;
+  top: -10px;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: #1a1a1a;
+}
+.rank1 { background: #ffd54a; }
+.rank2 { background: #c9ccd6; }
+.rank3 { background: #d68a4c; }
+.avatar { width: 56px; height: 56px; border-radius: 50%; background: var(--bg-elevated); margin-top: var(--space-3); }
+.podiumName { font-weight: 700; font-size: 0.95rem; }
+.podiumStat { font-size: 1.2rem; font-weight: 800; color: var(--yes-color); }
+.podiumLabel { font-size: 0.75rem; color: var(--text-tertiary); }
+
+.tableWrap { overflow-x: auto; margin-bottom: var(--space-12); }
+.table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.table th { text-align: left; color: var(--text-tertiary); font-weight: 600; padding: 10px 14px; border-bottom: 1px solid var(--border-color); font-size: 0.76rem; text-transform: uppercase; }
+.table td { padding: 13px 14px; border-bottom: 1px solid var(--border-color); }
+.userCell { display: flex; align-items: center; gap: 10px; }
+.userAvatar { width: 30px; height: 30px; border-radius: 50%; background: var(--bg-elevated); }
+.userName { font-weight: 700; }
+.userAddr { font-size: 0.75rem; color: var(--text-tertiary); font-family: var(--font-mono); }
